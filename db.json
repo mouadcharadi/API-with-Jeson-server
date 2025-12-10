@@ -1,0 +1,31 @@
+{
+  "users": [
+    {
+      "id": "1",
+      "name": "Alice",
+      "email": "alice@exemple.com"
+    },
+    {
+      "id": "2",
+      "name": "Bob",
+      "email": "bob@exemple.com"
+    },
+    {
+      "id": "3",
+      "name": "Mouad",
+      "email": "Mouad@exemple.com"
+    },
+    {
+      "id": "4",
+      "name": "Ahmad",
+      "email": "mouadcharadi@gmail.com"
+    }
+  ],
+  "posts": [
+    {
+      "id": "1",
+      "title": "Bonjour",
+      "author": "Alice"
+    }
+  ]
+}

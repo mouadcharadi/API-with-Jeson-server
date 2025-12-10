@@ -1,0 +1,64 @@
+
+
+  JSONPlaceholder => https://jsonplaceholder.typicode.com/
+
+          API => 'https://jsonplaceholder.typicode.com/todos/1'
+          API_post => 'https://jsonplaceholder.typicode.com/posts'
+
+
+  postman => https://www.postman.com/downloads/
+   
+  HTTPie => https://httpie.io/download
+
+  
+
+--------------------------------------- CREATE API -----------------------------------------
+
+ 1 => npm install -g json-server
+ 2 => json-server --version
+
+   ---- Folder --------
+ 3 => npm init -y
+ 4 => npm install json-server
+
+ ---- Verification-----------
+
+ 5 => ls node_modules/.bin/json-server
+ 6 => npx json-server --version
+
+  ------ creat database -------
+
+ 7 => npx json-server --watch db.json
+
+ --- الا بغيتي تعمر json من termenal
+
+ 8 => $ echo '{
+  "users": [
+    {"id": 1, "name": "Alice", "email": "alice@exemple.com"},
+    {"id": 2, "name": "Bob", "email": "bob@exemple.com"}
+  ],
+  "posts": [
+    {"id": 1, "title": "Bonjour", "author": "Alice"}
+  ]
+}' > db.json
+
+
+----- Host ------
+ 9 =>  npx json-server --watch db.json --port 3000
+    or=> npx json-server db.json --port 3000             
+
+--------------------------------------------------------------------------------------------------
+
+
+  => $ cat > demo-api.json << 'EOF'
+{
+  "students": [
+    {"id": 1, "name": "Marie", "grade": "A"},
+    {"id": 2, "name": "Pierre", "grade": "B"}
+  ]
+}
+EOF
+
+
+  => npx json-server db.json --port 3000
+
